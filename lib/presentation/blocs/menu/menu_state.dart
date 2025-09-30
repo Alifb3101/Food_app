@@ -1,0 +1,7 @@
+part of 'menu_bloc.dart';
+
+abstract class MenuState extends Equatable { @override List<Object?> get props => []; }
+class MenuInitial extends MenuState {}
+class MenuLoading extends MenuState {}
+class MenuLoaded extends MenuState { final List<MenuItem> items; MenuLoaded(this.items); @override List<Object?> get props => [items]; }
+class MenuError extends MenuState { final String message; MenuError(this.message); @override List<Object?> get props => [message]; }
